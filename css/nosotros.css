@@ -1,0 +1,23 @@
+
+body { margin: 0; font-family: 'Segoe UI', sans-serif; background: #f8fafc; color: #1e293b; }
+.navbar { background: #1e293b; padding: 15px; display: flex; justify-content: center; }
+.nav-links { display: flex; gap: 10px; list-style: none; padding: 0; flex-wrap: wrap; justify-content: center; }
+.nav-links a { color: #fff; text-decoration: none; font-size: 0.8rem; }
+.nav-links a.active { color: #38bdf8; font-weight: bold; }
+
+.nosotros-section { padding: 40px 20px; }
+.content-wrapper { display: flex; flex-direction: column; gap: 30px; }
+.text-content h2 { color: #0f172a; font-size: 2rem; margin-bottom: 15px; border-bottom: 4px solid #38bdf8; display: inline-block; }
+.text-content p { line-height: 1.8; color: #475569; margin-bottom: 15px; }
+
+.image-placeholder { background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(/img/images\ \(4\).jpg); color: white; height: 200px; display: flex; align-items: center; justify-content: center; border-radius: 15px; text-align: center; }
+
+
+@media (min-width: 768px) {
+    .nosotros-section { padding: 80px 10%; }
+    .content-wrapper { flex-direction: row; align-items: center; justify-content: space-between; }
+    .text-content { flex: 1; padding-right: 50px; }
+    .image-placeholder { flex: 1; height: 350px; }
+    .nav-links { gap: 30px; }
+    .nav-links a { font-size: 1rem; }
+}

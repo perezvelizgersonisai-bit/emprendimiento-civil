@@ -1,0 +1,24 @@
+
+body { margin: 0; font-family: 'Segoe UI', sans-serif; background: #0f172a; color: white; }
+.navbar { background: #1e293b; padding: 15px; display: flex; justify-content: center; }
+.nav-links { display: flex; gap: 10px; list-style: none; padding: 0; }
+.nav-links a { color: #94a3b8; text-decoration: none; font-size: 0.8rem; }
+.nav-links a.active { color: #38bdf8; }
+
+.portfolio-container { padding: 40px 20px; text-align: center; }
+.gallery { display: grid; grid-template-columns: 1fr; gap: 25px; margin-top: 30px; }
+
+.project-card { background: #1e293b; border-radius: 12px; overflow: hidden; transition: transform 0.3s; }
+.card-img1 { background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)) ,url(/img/images\ \(1\).jpg); height: 150px; color: white; display: flex; align-items: center; justify-content: center; font-weight: bold; }
+.card-img2 { background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)) ,url(/img/images\ \(2\).jpg); height: 150px; color: white; display: flex; align-items: center; justify-content: center; font-weight: bold; }
+.card-img3 { background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)) ,url(/img/images\ \(3\).jpg); height: 150px; color: white; display: flex; align-items: center; justify-content: center; font-weight: bold; }
+.card-info { padding: 20px; text-align: left; }
+.card-info h3 { margin: 0 0 10px 0; color: #38bdf8; }
+.card-info p { font-size: 0.9rem; color: #94a3b8; }
+
+@media (min-width: 768px) {
+    .gallery { grid-template-columns: repeat(3, 1fr); max-width: 1200px; margin: 40px auto; }
+    .project-card:hover { transform: translateY(-10px); }
+    .nav-links { gap: 30px; }
+    .nav-links a { font-size: 1rem; }
+}
